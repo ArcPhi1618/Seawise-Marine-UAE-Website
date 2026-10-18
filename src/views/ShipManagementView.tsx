@@ -9,15 +9,17 @@ import {
   Ship, 
   ArrowRight, 
   CheckCircle2, 
-  ShieldCheck, 
   Settings, 
-  Users, 
   Wrench, 
   Package, 
   Anchor, 
-  Search, 
-  FileText, 
-  AlertTriangle 
+  Calendar,
+  Globe,
+  UtensilsCrossed,
+  ShoppingBag,
+  Coffee,
+  Bell,
+  HeartHandshake
 } from 'lucide-react';
 
 interface ShipManagementViewProps {
@@ -27,17 +29,17 @@ interface ShipManagementViewProps {
 
 const getServiceIcon = (index: number) => {
   switch (index) {
-    case 0: return <Settings className="w-5 h-5 text-slate-300" />;
-    case 1: return <ShieldCheck className="w-5 h-5 text-slate-300" />;
-    case 2: return <Users className="w-5 h-5 text-slate-300" />;
-    case 3: return <Wrench className="w-5 h-5 text-slate-300" />;
-    case 4: return <Package className="w-5 h-5 text-slate-300" />;
-    case 5: return <Anchor className="w-5 h-5 text-slate-300" />;
-    case 6: return <Search className="w-5 h-5 text-slate-300" />;
-    case 7: return <Ship className="w-5 h-5 text-slate-300" />;
-    case 8: return <FileText className="w-5 h-5 text-slate-300" />;
-    case 9: return <AlertTriangle className="w-5 h-5 text-slate-300" />;
-    default: return <Ship className="w-5 h-5 text-slate-300" />;
+    case 0: return <Ship className="w-5 h-5 text-slate-300" />;
+    case 1: return <Wrench className="w-5 h-5 text-slate-300" />;
+    case 2: return <Anchor className="w-5 h-5 text-slate-300" />;
+    case 3: return <Calendar className="w-5 h-5 text-slate-300" />;
+    case 4: return <Globe className="w-5 h-5 text-slate-300" />;
+    case 5: return <UtensilsCrossed className="w-5 h-5 text-slate-300" />;
+    case 6: return <ShoppingBag className="w-5 h-5 text-slate-300" />;
+    case 7: return <Coffee className="w-5 h-5 text-slate-300" />;
+    case 8: return <Bell className="w-5 h-5 text-slate-300" />;
+    case 9: return <HeartHandshake className="w-5 h-5 text-slate-300" />;
+    default: return <Settings className="w-5 h-5 text-slate-300" />;
   }
 };
 
