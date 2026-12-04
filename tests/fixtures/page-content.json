@@ -1,0 +1,172 @@
+{
+  "Home": {
+    "headings": [
+      "Professional &amp; Solutions-Focused Options",
+      "Practical Maritime Expertise. Reliable Solutions.",
+      "Our Services",
+      "Ship Management",
+      "Maritime Trading",
+      "Marine Services",
+      "Why Choose Seawise",
+      "Safety &amp; Integrity",
+      "Technical Expertise",
+      "Reliable, Efficient Operations",
+      "Discuss Your Maritime Requirements"
+    ],
+    "sections": 5,
+    "images": [
+      "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&amp;fit=crop&amp;w=2000&amp;q=85"
+    ],
+    "buttons": [
+      "Discover Seawise Marine",
+      "Explore Ship Management",
+      "Explore Maritime Trading",
+      "Explore Marine Services",
+      "Learn about our approach",
+      "Request a Consultation"
+    ]
+  },
+  "About": {
+    "headings": [
+      "Maritime Experience. Professional Management.",
+      "Our Purpose",
+      "Our Experience &amp; Approach",
+      "Safety &amp; Integrity",
+      "Technical Expertise",
+      "Reliable, Efficient Operations",
+      "Events Organizing &amp; Managing",
+      "General Trading Import &amp; Export",
+      "Other Food Service Activities",
+      "E-Commerce",
+      "Wholesale of Coffee Trading - Import &amp; Export",
+      "Concierge Services",
+      "Hospitality Services",
+      "Speak Directly with Our Maritime Leadership"
+    ],
+    "sections": 4,
+    "images": [
+      "https://images.unsplash.com/photo-1518241353330-0f7941c2d9b5?auto=format&amp;fit=crop&amp;w=1600&amp;q=80",
+      "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&amp;fit=crop&amp;w=1600&amp;q=80"
+    ],
+    "buttons": ["Request a Consultation"]
+  },
+  "ShipManagement": {
+    "headings": [
+      "Ship Management",
+      "Ongoing Vessel Management",
+      "Technical &amp; Machinery Management",
+      "Safety &amp; Compliance Oversight",
+      "Vessel Operations &amp; Crew Readiness",
+      "Maintenance &amp; Dry-Dock Planning",
+      "Our Approach",
+      "Assess",
+      "Plan",
+      "Execute",
+      "Monitor",
+      "Improve",
+      "Ready to Discuss Your Vessel Requirements?"
+    ],
+    "sections": 4,
+    "images": [
+      "https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&amp;fit=crop&amp;w=1600&amp;q=80"
+    ],
+    "buttons": [
+      "Ask About This Service",
+      "Ask About This Service",
+      "Ask About This Service",
+      "Ask About This Service",
+      "Discuss Your Vessel Requirements"
+    ]
+  },
+  "MaritimeTrading": {
+    "headings": [
+      "Maritime Trading",
+      "Reliable Sourcing. Technical Understanding. Responsive Coordination.",
+      "Reliable Sourcing",
+      "Technical Understanding",
+      "Responsive Coordination",
+      "Marine Trading Portfolio",
+      "Marine Equipment",
+      "Ship Spare Parts",
+      "Engine &amp; Machinery Components",
+      "Deck &amp; Safety Equipment",
+      "Marine Consumables",
+      "Technical Supplies",
+      "Ship Stores",
+      "Procurement &amp; Supply Coordination",
+      "Ships &amp; Boats Trading",
+      "Structured Supply Chain Workflow",
+      "Requisition Review",
+      "Sourcing &amp; Quotation",
+      "Quality Inspection",
+      "Port/Berth Delivery",
+      "Need Machinery Spares or Technical Stores?"
+    ],
+    "sections": 5,
+    "images": [
+      "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&amp;fit=crop&amp;w=1600&amp;q=80"
+    ],
+    "buttons": [
+      "Request a Quote",
+      "Request a Quote",
+      "Request a Quote",
+      "Request a Quote",
+      "Request a Quote",
+      "Request a Quote",
+      "Request a Quote",
+      "Request a Quote",
+      "Ask About Vessel Trading",
+      "Submit a Supply Inquiry"
+    ]
+  },
+  "MarineServices": {
+    "headings": [
+      "Marine Services",
+      "Specialized Technical Support",
+      "Marine Consultancy",
+      "Technical Consultancy",
+      "Vessel Condition Assessment",
+      "Pre-Purchase Vessel Inspection",
+      "Repair &amp; Maintenance Coordination",
+      "Troubleshooting &amp; Technical Support",
+      "Port Services Coordination",
+      "Marine Project Support",
+      "Practical Solutions for Real-World Vessel Challenges",
+      "Root-Cause Troubleshooting",
+      "Independent Condition Audits",
+      "Facing a Complex Vessel Challenge?"
+    ],
+    "sections": 4,
+    "images": [
+      "https://images.unsplash.com/photo-1508873696983-2df57036476b?auto=format&amp;fit=crop&amp;w=1600&amp;q=80",
+      "https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&amp;fit=crop&amp;w=1600&amp;q=80"
+    ],
+    "buttons": [
+      "Request Support",
+      "Request Support",
+      "Request Support",
+      "Request Support",
+      "Request Support",
+      "Request Support",
+      "Request Support",
+      "Request Support",
+      "Discuss Your Requirements"
+    ]
+  },
+  "Contact": {
+    "headings": [
+      "GET IN TOUCH",
+      "Need Technical Assistance?",
+      "General Inquiries",
+      "United Arab Emirates Headquarters",
+      "Technical Support",
+      "Trading &amp; Procurement",
+      "Working Hours &amp; Emergency Support"
+    ],
+    "sections": 0,
+    "images": [
+      "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&amp;fit=crop&amp;w=1600&amp;q=80"
+    ],
+    "buttons": ["Send Inquiry"]
+  }
+}

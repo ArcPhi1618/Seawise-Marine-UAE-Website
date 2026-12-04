@@ -1,0 +1,184 @@
+import { RelatedServices } from '@/components/RelatedServices';
+import { PageId } from '@/config/navigation';
+import { SERVICE_DIVISIONS } from '@/content/services';
+import { MARITIME_IMAGES } from '@/content/images';
+import { APPROACH_STEPS, SHIP_MANAGEMENT_SERVICES } from '@/content/services';
+import { CheckCircle2, Settings, ShieldCheck, Ship, Wrench } from 'lucide-react';
+import React from 'react';
+
+interface ShipManagementPageProps {
+  onNavigate: (page: PageId) => void;
+  onRequestConsultation: (service?: string) => void;
+}
+
+const SERVICE_ICONS = {
+  'technical-management': Settings,
+  'safety-compliance': ShieldCheck,
+  'crew-operations': Ship,
+  'maintenance-planning': Wrench,
+};
+const getServiceIcon = (id: string) => {
+  const Icon = SERVICE_ICONS[id as keyof typeof SERVICE_ICONS] ?? Ship;
+  return <Icon className="w-5 h-5 text-neutral-300" />;
+};
+
+export const ShipManagementPage: React.FC<ShipManagementPageProps> = ({
+  onNavigate,
+  onRequestConsultation,
+}) => {
+  return (
+    <div className="bg-marine-canvas text-neutral-100 min-h-screen pt-24 pb-20">
+      {/* 1. HERO */}
+      <section className="relative py-16 lg:py-24 border-b border-neutral-800 overflow-hidden">
+        <div className="absolute inset-0 z-0 opacity-20">
+          <img
+            src={MARITIME_IMAGES.dryDocking}
+            alt="Ship dry dock maintenance and technical overhaul"
+            className="w-full h-full object-cover object-center"
+          />
+          <div className="absolute inset-0 bg-linear-to-r from-marine-canvas via-marine-canvas/90 to-marine-canvas" />
+        </div>
+
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-3xl">
+            <h1 className="font-display text-3xl sm:text-5xl font-bold text-white uppercase tracking-wider leading-tight mb-6">
+              Ship Management
+            </h1>
+            <p className="text-base sm:text-lg text-neutral-300 leading-relaxed max-w-2xl font-light mb-8">
+              {SERVICE_DIVISIONS.find((item) => item.id === 'ship-management')!.description}
+            </p>
+
+            <RelatedServices currentService="ship-management" onNavigate={onNavigate} />
+          </div>
+        </div>
+      </section>
+
+      {/* 2. ONGOING VESSEL MANAGEMENT */}
+      <section className="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-3xl mb-16">
+          <div className="flex items-center gap-2 mb-3">
+            <span className="w-6 h-px bg-neutral-500"></span>
+            <span className="text-xs font-tech font-bold uppercase tracking-widest text-neutral-300">
+              Technical Capabilities
+            </span>
+          </div>
+          <h2 className="font-display text-3xl sm:text-4xl font-bold text-white uppercase tracking-wider mb-4">
+            Ongoing Vessel Management
+          </h2>
+          <p className="text-base text-neutral-400">
+            Engineered to safeguard physical assets, maintain regulatory class standing, and
+            optimize OPEX.
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-6">
+          {SHIP_MANAGEMENT_SERVICES.map((srv) => (
+            <div
+              key={srv.id}
+              className="bg-marine-panel border border-neutral-800 p-6 hover:border-neutral-500 transition-all flex flex-col justify-between group"
+            >
+              <div>
+                <div className="flex items-center justify-between border-b border-neutral-800 pb-3 mb-4">
+                  <div className="w-8 h-8 bg-neutral-900 border border-neutral-700 flex items-center justify-center">
+                    {getServiceIcon(srv.id)}
+                  </div>
+                </div>
+
+                <h3 className="font-display text-lg font-bold text-white uppercase tracking-wider mb-2 group-hover:text-neutral-200 transition-colors">
+                  {srv.title}
+                </h3>
+
+                <p className="text-xs text-neutral-400 leading-relaxed mb-5">{srv.description}</p>
+
+                <div className="space-y-1.5 mb-6">
+                  {srv.keyPoints.map((point) => (
+                    <div key={point} className="flex items-center gap-2 text-xs text-neutral-300">
+                      <CheckCircle2 className="w-3.5 h-3.5 text-neutral-400 shrink-0" />
+                      <span>{point}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              <div className="pt-3 border-t border-neutral-800">
+                <button
+                  onClick={() => onRequestConsultation(`Ship Management: ${srv.title}`)}
+                  className="text-xs font-tech font-bold text-neutral-300 hover:text-white uppercase tracking-wider flex items-center gap-1.5 cursor-pointer"
+                >
+                  <span>Ask About This Service</span>
+                </button>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* 3. OUR APPROACH (5 STEPS) */}
+      <section className="py-24 bg-marine-section border-t border-neutral-800">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-3xl mb-16">
+            <div className="flex items-center gap-2 mb-3">
+              <span className="w-6 h-px bg-neutral-500"></span>
+              <span className="text-xs font-tech font-bold uppercase tracking-widest text-neutral-300">
+                Our Approach
+              </span>
+            </div>
+            <h2 className="font-display text-3xl sm:text-4xl font-bold text-white uppercase tracking-wider mb-4">
+              Our Approach
+            </h2>
+            <p className="text-base text-neutral-400">
+              How Seawise Marine applies technical and operational knowledge throughout the vessel
+              management lifecycle.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-5 gap-6">
+            {APPROACH_STEPS.map((step) => (
+              <div
+                key={step.step}
+                className="bg-marine-panel border border-neutral-800 p-6 flex flex-col justify-between hover:border-neutral-500 transition-colors"
+              >
+                <div>
+                  <span className="font-tech text-xs font-bold text-neutral-400 block mb-2">
+                    STEP {step.step}
+                  </span>
+                  <h3 className="font-display text-base font-bold text-white uppercase tracking-wider mb-3">
+                    {step.title}
+                  </h3>
+                  <p className="text-xs text-neutral-400 leading-relaxed mb-4">
+                    {step.description}
+                  </p>
+                </div>
+
+                <div className="pt-3 border-t border-neutral-800 text-[11px] font-tech text-neutral-300">
+                  <span className="text-neutral-400 block text-[10px]">DELIVERABLE:</span>
+                  {step.deliverable}
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 4. CTA BANNER */}
+      <section className="py-16 bg-marine-footer border-t border-neutral-800">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+          <div>
+            <h3 className="font-display text-2xl font-bold uppercase tracking-wider text-white">
+              Ready to Discuss Your Vessel Requirements?
+            </h3>
+            <p className="text-xs sm:text-sm text-neutral-400 mt-1">
+              Our technical superintendents are available to evaluate your vessel’s scope of work.
+            </p>
+          </div>
+          <button
+            onClick={() => onRequestConsultation('Ship Management')}
+            className="px-6 py-3.5 bg-white hover:bg-neutral-200 text-neutral-950 text-xs font-display font-bold uppercase tracking-[0.18em] transition-all cursor-pointer whitespace-nowrap border border-neutral-300"
+          >
+            Discuss Your Vessel Requirements
+          </button>
+        </div>
+      </section>
+    </div>
+  );
+};

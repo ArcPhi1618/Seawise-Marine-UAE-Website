@@ -1,0 +1,10 @@
+/* Shared palette: existing colors preserved exactly. */
+@theme {
+  --color-marine-section: #121418;
+  --color-marine-deep: #0a0b0e;
+  --color-marine-footer: #0b0c0e;
+  --color-marine-canvas: #0e1013;
+  --color-marine-panel: #14161a;
+  --color-marine-card: #16181e;
+  --color-marine-raised: #181a20;
+}
