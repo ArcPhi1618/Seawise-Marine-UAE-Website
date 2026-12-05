@@ -4,14 +4,13 @@
       "Professional &amp; Solutions-Focused Options",
       "Practical Maritime Expertise. Reliable Solutions.",
       "OUR SERVICES",
-      "SHIP MANAGEMENT",
-      "MARITIME TRADING",
-      "MARINE SERVICES",
-      "WHY CHOOSE SEAWISE MARINE",
-      "WHAT SEAWISE MARINE STANDS FOR PROFESSIONAL MARITIME EXPERTISE",
-      "Safety &amp; Integrity",
-      "Technical Expertise",
-      "Reliable, Efficient Operations",
+      "Ship Management",
+      "Maritime Trading",
+      "Marine Services",
+      "WHY CHOOSE SEAWISE MARINE?",
+      "&quot;Seawise Marine is not simply a service provider, but a dependable maritime partner combining technical knowledge, sea-going experience, and commercial understanding.&quot;",
+      "WHAT SEAWISE MARINE STANDS FOR:",
+      "Our Brand Personality:",
       "Discuss Your Maritime Requirements"
     ],
     "sections": 5,
@@ -28,7 +27,10 @@
   "About": {
     "headings": [
       "Maritime Experience. Professional Management.",
-      "Our Purpose",
+      "OUR PROFESSIONAL PROMISE",
+      "&quot;Experienced at Sea, Professional Ashore.&quot;",
+      "Our Vision",
+      "Our Mission",
       "OUR CORE VALUES",
       "SAFETY",
       "TECHNICAL EXCELLENCE",
@@ -46,8 +48,13 @@
       "Hospitality Services",
       "Speak Directly with Our Maritime Leadership"
     ],
-    "sections": 5,
-    "images": ["img/SeawiseMarine_boat%20(3).jpg", "img/SeawiseMarine_boat%20(1).jpg"],
+    "sections": 6,
+    "images": [
+      "img/SeawiseMarine_boat%20(3).jpg",
+      "img/SeawiseMarine_boat%20(1).jpg",
+      "img/SeawiseMarine_boat%20(5).jpg",
+      "img/SeawiseMarine_boat%20(2).jpg"
+    ],
     "buttons": ["Request a Consultation"]
   },
   "ShipManagement": {

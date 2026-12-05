@@ -5,7 +5,7 @@ import { renderToStaticMarkup } from 'react-dom/server';
 import { PageContent } from '@/app/PageContent';
 import type { CanonicalPageId } from '@/config/navigation';
 import { SERVICE_DIVISIONS } from '@/content/services';
-import { COMPANY_STRENGTHS } from '@/content/company';
+import { COMPANY_VISION_MISSION } from '@/content/company';
 import { InquiryForm } from '@/features/inquiries/InquiryForm';
 import { getServiceOptions } from '@/features/inquiries/config';
 const render = (currentPage: CanonicalPageId) =>
@@ -16,10 +16,10 @@ const render = (currentPage: CanonicalPageId) =>
       onRequestConsultation: () => {},
     }),
   );
-test('Home and About have five and four sections with three shared strengths', () => {
+test('Home and About render their current section structure and vision statements', () => {
   assert.equal((render('home').match(/<section\b/g) ?? []).length, 5);
-  assert.equal((render('about').match(/<section\b/g) ?? []).length, 4);
-  assert.equal(COMPANY_STRENGTHS.length, 3);
+  assert.equal((render('about').match(/<section\b/g) ?? []).length, 6);
+  assert.equal(COMPANY_VISION_MISSION.length, 2);
   for (const item of SERVICE_DIVISIONS) assert.equal(item.capabilities.length, 3);
   assert.ok(render('about').includes('id="why-seawise"'));
 });
