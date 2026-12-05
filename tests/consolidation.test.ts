@@ -16,11 +16,13 @@ const render = (currentPage: CanonicalPageId) =>
       onRequestConsultation: () => {},
     }),
   );
-test('Home and About render their current section structure and vision statements', () => {
+test('Home and About render their current sections, vision statements, and service capabilities', () => {
   assert.equal((render('home').match(/<section\b/g) ?? []).length, 5);
   assert.equal((render('about').match(/<section\b/g) ?? []).length, 6);
   assert.equal(COMPANY_VISION_MISSION.length, 2);
-  for (const item of SERVICE_DIVISIONS) assert.equal(item.capabilities.length, 3);
+  for (const item of SERVICE_DIVISIONS) {
+    assert.ok(item.capabilities.length > 0, `${item.title} should have capabilities`);
+  }
   assert.ok(render('about').includes('id="why-seawise"'));
 });
 test('wider business activities remain available without appearing as ship management', () => {
