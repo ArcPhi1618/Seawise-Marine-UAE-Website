@@ -52,8 +52,8 @@ export const MarineServicesPage: React.FC<MarineServicesPageProps> = ({
       <section className="relative py-16 lg:py-24 border-b border-neutral-800 overflow-hidden">
         <div className="absolute inset-0 z-0 opacity-20">
           <img
-            src={MARITIME_IMAGES.bridgeConsole}
-            alt="Marine engineering bridge operations and technical advisory"
+            src={MARITIME_IMAGES.cargoVessel}
+            alt="Cargo vessel underway at sea"
             className="w-full h-full object-cover object-center"
           />
           <div className="absolute inset-0 bg-linear-to-r from-marine-canvas via-marine-canvas/90 to-marine-canvas" />

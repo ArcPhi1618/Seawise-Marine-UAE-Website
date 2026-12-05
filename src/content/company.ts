@@ -1,41 +1,94 @@
 export const COMPANY_STRENGTHS = [
   {
-    title: 'Safety & Integrity',
-    summary: 'Safety-led decisions, clear reporting, and accountable support for owners and crews.',
-    description:
-      'We bring safety and compliance into everyday vessel decisions. Honest reporting helps owners understand the condition of their assets, planned work, and the reasons behind our recommendations.',
-    practices: [
-      'Safety and regulatory oversight',
-      'Transparent reporting and recommendations',
-      'Respect for crew welfare and operational limits',
+    title: 'why-seawise',
+    description: 'Not simply a service provider, but a dependable maritime partner combining technical knowledge, sea-going experience, and commercial understanding.',
+    brandpersonality: [
+      'Professional',
+      'Experienced',
+      'Reliable',
+      'Technical',
+      'Practical',
+      'Responsive',
+      'Safety-conscious',
+      'Trustworthy',
+      'Forward-thinking'
     ],
-  },
-  {
-    title: 'Technical Expertise',
-    summary: 'Marine engineering and sea-going experience applied to practical vessel needs.',
-    description:
-      'Our marine engineers and captains connect onboard experience with shore-based support. We assess machinery condition, investigate technical problems, and plan work around the realities of vessel operations.',
-    practices: [
-      'Engineering and navigation experience',
-      'Condition assessment and troubleshooting',
-      'Maintenance planning informed by vessel needs',
-    ],
-  },
-  {
-    title: 'Reliable, Efficient Operations',
-    summary:
-      'Coordinated maintenance and responsive support, with attention to schedules and cost.',
-    description:
-      "We coordinate technical work and operational support with the owner's priorities in mind. Our approach balances vessel availability, operating budgets, and long-term asset care through structured planning and follow-through.",
-    practices: [
-      'Coordinated planning and execution',
-      'Responsive technical and operational support',
-      'Cost-conscious decisions and long-term partnerships',
-    ],
-  },
+  }
 ];
 
+export const COMPANY_VISION_MISSION = [
+  {
+    id: 'vision',
+    eyebrow: 'Strategic Horizon',
+    title: 'Our Vision',
+    icon: 'vision',
+    paragraphs: [
+      'To become a trusted and respected maritime partner, recognized for professional ship management, reliable marine trading, and quality marine services—driven by the expertise of experienced Marine Engineers, Captains, and maritime professionals.',
+    ],
+  },
+  {
+    id: 'mission',
+    eyebrow: '',
+    title: 'Our Mission',
+    icon: 'mission',
+    paragraphs: [
+      'To deliver safe, reliable, efficient, and cost-effective maritime solutions through professional ship management, responsible trading, and responsive marine services.',
+      'We combine practical sea-going experience, technical knowledge, operational discipline, and modern management practices to help our clients protect their vessels, optimize performance, control costs, and achieve long-term success.',
+    ],
+  },
+] as const;
 
+export const CORE_VALUES = [
+  {
+    id: 'safety',
+    title: 'SAFETY',
+    icon: 'safety',
+    description:
+      'Safety is at the heart of everything we do. We protect our people, vessels, cargo, clients, and the marine environment.',
+  },
+  {
+    id: 'technical-excellence',
+    title: 'TECHNICAL EXCELLENCE',
+    icon: 'technicalExcellence',
+    description:
+      'Our decisions are supported by practical knowledge and technical expertise from experienced Marine Engineers and maritime professionals.',
+  },
+  {
+    id: 'professionalism',
+    title: 'PROFESSIONALISM',
+    icon: 'professionalism',
+    description:
+      'We operate with discipline, competence, accountability, and respect for international maritime standards.',
+  },
+  {
+    id: 'integrity',
+    title: 'INTEGRITY',
+    icon: 'integrity',
+    description:
+      'We believe in honest communication, transparency, responsibility, and building relationships based on trust.',
+  },
+  {
+    id: 'reliability',
+    title: 'RELIABILITY',
+    icon: 'reliability',
+    description:
+      'Our clients depend on us to deliver. We focus on dependable operations, timely response, and consistent service.',
+  },
+  {
+    id: 'efficiency',
+    title: 'EFFICIENCY',
+    icon: 'efficiency',
+    description:
+      'We continuously seek better ways to improve vessel performance, reduce unnecessary costs, and maximize operational value.',
+  },
+  {
+    id: 'maritime-experience',
+    title: 'MARITIME EXPERIENCE',
+    icon: 'maritimeExperience',
+    description:
+      'Our strength comes from understanding life at sea as well as the challenges of managing vessels from shore.',
+  },
+] as const;
 
 // Existing wider business offerings, kept separate from ongoing vessel management.
 export const ADDITIONAL_ACTIVITIES = [

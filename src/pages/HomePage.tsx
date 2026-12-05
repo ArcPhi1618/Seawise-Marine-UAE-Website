@@ -3,7 +3,7 @@ import type { PageId } from '@/config/navigation';
 import { COMPANY_STRENGTHS } from '@/content/company';
 import { MARITIME_IMAGES } from '@/content/images';
 import { SERVICE_DIVISIONS } from '@/content/services';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, CircleCheck } from 'lucide-react';
 import { motion } from 'motion/react';
 
 interface HomePageProps {
@@ -43,7 +43,7 @@ function HeroSection() {
           </h1>
 
           {/* Supporting Text */}
-          <p className="text-base sm:text-lg text-neutral-300 leading-relaxed font-normal mb-8 max-w-2xl">
+          <p className="text-base sm:text-xl text-neutral-300 leading-relaxed font-semibold mb-8 max-w-2xl">
             Professional ship management, maritime trading, and marine services built on practical
             sea-going experience, technical expertise, and operational discipline.
           </p>
@@ -85,7 +85,7 @@ function IntroductionSection({ onNavigate }: { onNavigate: (page: PageId) => voi
             <div className="h-0.5 w-16 bg-neutral-400 mt-2"></div>
           </div>
 
-          <div className="lg:col-span-7 space-y-6 text-neutral-300 leading-relaxed text-base">
+          <div className="lg:col-span-7 space-y-6 text-neutral-300 text-xl">
             <p>
               <strong className="text-white font-semibold">Seawise Marine</strong> is a professional
               maritime company specializing in Ship Management, Maritime Trading, and Marine
@@ -127,9 +127,9 @@ function CoreServicesSection({ onNavigate }: { onNavigate: (page: PageId) => voi
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <h2 className="font-display text-3xl sm:text-4xl font-bold text-white mb-4">
-          Our Services
+          OUR SERVICES
         </h2>
-        <p className="text-base text-neutral-300 mb-10 max-w-2xl">
+        <p className="text-xl text-neutral-300 mb-10 max-w-2xl">
           Choose ongoing vessel management, equipment supply, or support for a specific technical
           assignment.
         </p>
@@ -137,20 +137,22 @@ function CoreServicesSection({ onNavigate }: { onNavigate: (page: PageId) => voi
           {SERVICE_DIVISIONS.map((service) => (
             <article
               key={service.id}
-              className="bg-marine-panel border border-neutral-800 p-7 flex flex-col"
+              className="bg-marine-panel border border-neutral-800 p-7 flex flex-col hover:border-white"
             >
-              <h3 className="font-display text-xl font-bold text-white mb-3">{service.title}</h3>
-              <p className="text-base text-neutral-300 leading-relaxed mb-6">
+              <h3 className="font-display text-xl font-bold text-white mb-4 pb-3 border-b-2 capitalize">
+                {service.title}
+              </h3>
+              <p className="text-base text-neutral-300 leading-relaxed mb-6 min-h-20">
                 {service.description}
               </p>
-              <ul className="list-disc pl-5 space-y-3 text-sm text-neutral-300 mb-8">
+              <ul className="list-disc pl-5 space-y-2 text-sm text-neutral-300 mb-6 pb-4 border-b-2 flex-1">
                 {service.capabilities.map((item) => (
                   <li key={item}>{item}</li>
                 ))}
               </ul>
               <button
                 onClick={() => onNavigate(service.id)}
-                className="mt-auto w-full px-4 py-3 border border-neutral-700 bg-neutral-900 hover:bg-neutral-800 text-white text-sm font-semibold cursor-pointer"
+                className="mt-auto w-full px-4 py-3 border border-neutral-700 bg-linear-to-r from-neutral-800 to-neutral-900 hover:bg-neutral-800 text-white text-sm font-semibold cursor-pointer"
               >
                 Explore {service.title}
               </button>
@@ -169,17 +171,75 @@ function WhyChooseSection({ onNavigate }: { onNavigate: (page: PageId) => void }
       className="py-20 lg:py-24 bg-marine-section border-y border-neutral-800"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 className="font-display text-3xl sm:text-4xl font-bold text-white mb-10">
-          Why Choose Seawise
-        </h2>
-        <div className="grid md:grid-cols-3 gap-8">
-          {COMPANY_STRENGTHS.map((item) => (
-            <article key={item.title} className="border-t border-neutral-600 pt-6">
-              <h3 className="font-display text-xl font-semibold text-white mb-3">{item.title}</h3>
-              <p className="text-base text-neutral-300 leading-relaxed">{item.summary}</p>
-            </article>
-          ))}
+        <div className="w-full max-w-2xl pb-8">
+          <h2 className="font-display text-3xl sm:text-4xl font-bold text-white mb-6">
+            WHY CHOOSE SEAWISE MARINE?
+          </h2>
         </div>
+
+        <div className="grid gap-10 lg:grid-cols-2 lg:items-center">
+          <div className="space-y-8">
+            <h3 className="font-display text-lg font-semibold italic leading-relaxed text-white">
+              "Seawise Marine is not simply a service provider, but a dependable maritime partner
+              combining technical knowledge, sea-going experience, and commercial understanding."
+            </h3>
+
+            {COMPANY_STRENGTHS.map((item) => {
+              const splitAt = Math.ceil(item.brandpersonality.length / 2);
+              const personalityColumns = [
+                item.brandpersonality.slice(0, splitAt),
+                item.brandpersonality.slice(splitAt),
+              ];
+
+              return (
+                <article key={item.title}>
+                  <div className="mb-8 flex min-h-32 w-full flex-col justify-center border border-neutral-700 bg-neutral-900 p-5">
+                    <h3 className="font-display text-lg font-bold leading-snug text-neutral-300 sm:text-xl">
+                      WHAT SEAWISE MARINE STANDS FOR:
+                    </h3>
+                    <p className="font-display text-lg font-semibold italic leading-snug text-neutral-300">
+                      "PROFESSIONAL MARITIME EXPERTISE"
+                    </p>
+                  </div>
+
+                  <h3 className="mb-4 font-display text-lg font-bold leading-snug text-neutral-300 sm:text-xl border-t-2 pt-8">
+                    Our Brand Personality:
+                  </h3>
+                  <div className="grid grid-cols-1 gap-x-8 sm:grid-cols-2">
+                    {personalityColumns.map((column, columnIndex) => (
+                      <ul key={columnIndex} className="space-y-3">
+                        {column.map((brandpersonality) => (
+                          <li
+                            key={brandpersonality}
+                            className="flex items-start gap-3 text-neutral-300"
+                          >
+                            <CircleCheck
+                              className="mt-0.5 h-4 w-4 shrink-0 text-neutral-400 text-lg"
+                              aria-hidden="true"
+                            />
+                            <span>{brandpersonality}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    ))}
+                  </div>
+                </article>
+              );
+            })}
+          </div>
+
+          <div className="flex h-full items-center justify-center m-8">
+            <div className="relative aspect-4/3 w-full overflow-hidden border-8 border-neutral-700">
+              <img
+                src={MARITIME_IMAGES.whySeawise}
+                alt="Marine support vessel alongside at harbor"
+                className="h-full w-full object-cover object-center brightness-90 transition-transform duration-1000 motion-safe:hover:scale-105"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+
         <button
           onClick={() => onNavigate('why-seawise')}
           className="mt-10 text-sm font-semibold text-white underline underline-offset-4 hover:text-neutral-300 cursor-pointer"

@@ -4,25 +4,36 @@ Run npm run dev before editing. All paths below are relative to the project root
 
 ## Find the correct file
 
-| Change                                                | File                                                        |
-| ----------------------------------------------------- | ----------------------------------------------------------- |
-| Homepage sections, content, and order                 | src/pages/HomePage.tsx                                      |
-| About sections, content, and order                    | src/pages/AboutPage.tsx                                     |
-| Ship management page                                  | src/pages/ShipManagementPage.tsx                            |
-| Trading catalog and search UI                         | src/pages/MaritimeTradingPage.tsx                           |
-| Marine services page                                  | src/pages/MarineServicesPage.tsx                            |
-| Contact page                                          | src/pages/ContactPage.tsx                                   |
-| Header and mobile menu                                | src/components/layout/Header.tsx                            |
-| Footer layout                                         | src/components/layout/Footer.tsx                            |
-| Footer brand copy, tagline, and contact values         | src/content/site-info.ts                                    |
-| Shared image URLs                                     | src/content/images.ts                                       |
-| Company strengths, activities, and vessel trading     | src/content/company.ts                                      |
-| Service divisions, catalogs, and process steps        | src/content/services.ts                                     |
-| Service navigation and footer links                   | src/config/navigation.ts                                    |
-| Entrance animation                                    | src/config/animation.ts                                     |
-| Shared colors                                         | src/styles/theme.css                                        |
-| Fonts, grids, and base CSS                            | src/styles/global.css                                       |
-| Browser title, social metadata, favicon, font loading | index.html                                                  |
+| Change                                                       | File                                                        |
+| ------------------------------------------------------------ | ----------------------------------------------------------- |
+| Homepage order                                               | src/pages/HomePage.tsx                                      |
+| Homepage headline and hero                                   | src/pages/home/HeroSection.tsx                              |
+| Homepage introduction                                        | src/pages/home/IntroductionSection.tsx                      |
+| Three homepage service cards                                 | src/pages/home/CoreServicesSection.tsx                      |
+| Homepage grouped strengths                                   | src/pages/home/WhyChooseSection.tsx                         |
+| Homepage closing contact buttons                             | src/pages/home/ContactSection.tsx                           |
+| About section order                                          | src/pages/AboutPage.tsx                                     |
+| About hero and company introduction                          | src/pages/about/HeroSection.tsx and IntroductionSection.tsx |
+| Full Why Seawise content                                     | src/pages/about/WhySeawiseSection.tsx                       |
+| About closing contact button                                 | src/pages/about/ContactSection.tsx                          |
+| Ship management page                                         | src/pages/ShipManagementPage.tsx                            |
+| Trading catalog and search UI                                | src/pages/MaritimeTradingPage.tsx                           |
+| Marine services page                                         | src/pages/MarineServicesPage.tsx                            |
+| Contact page                                                 | src/pages/ContactPage.tsx                                   |
+| Header and mobile menu                                       | src/components/layout/Header.tsx                            |
+| Footer layout                                                | src/components/layout/Footer.tsx                            |
+| Footer brand copy and tagline                                | src/content/brand.ts                                        |
+| Shared image URLs                                            | src/content/images.ts                                       |
+| Contact values                                               | src/content/contact.ts                                      |
+| Company strengths, seven core values, and company activities | src/content/company.ts                                      |
+| Ship management catalog and process steps                    | src/content/ship-management.ts                              |
+| Trading catalog entries                                      | src/content/maritime-trading.ts                             |
+| Marine services catalog entries                              | src/content/marine-services.ts                              |
+| Service navigation and footer links                          | src/config/navigation.ts                                    |
+| Entrance animation                                           | src/config/animation.ts                                     |
+| Shared colors                                                | src/styles/theme.css                                        |
+| Fonts, grids, and base CSS                                   | src/styles/global.css                                       |
+| Browser title, social metadata, favicon, font loading        | index.html                                                  |
 
 ## Change text and services
 
@@ -38,15 +49,15 @@ For example, add a searchable trading category to MARITIME_TRADING_ITEMS:
 },
 ```
 
-The trading page automatically renders the item, and its title, description, and tag become searchable. Homepage service summaries are separately written in HomePage.tsx, so catalog edits do not automatically rewrite them.
+The trading page automatically renders the item, and its title, description, and tag become searchable. Homepage service summaries are separately written in CoreServicesSection.tsx, so catalog edits do not automatically rewrite them.
 
 Ship management entries have stable IDs. Preserve IDs and keep them unique. Their icons are selected by ID in getServiceIcon inside ShipManagementPage.tsx; rearranging entries no longer swaps their icons. Marine service icons use iconName in MarineServicesPage.tsx. Add the matching Lucide icon import and lookup case when introducing a new icon.
 
-COMPANY_STRENGTHS in content/company.ts contains three themes. The homepage uses summary; About uses description and practices. About's background and purpose are in AboutPage.tsx. Additional business activities and VESSEL_TRADING are also in content/company.ts; activities appear in an expandable section on About, while vessel trading appears on Maritime Trading.
+COMPANY_STRENGTHS in content/company.ts contains the three themes used on the homepage. CORE_VALUES in the same file supplies the seven cards in About's Core Values section. About's hero, purpose, and section layout are in AboutPage.tsx. Additional business activities remain in company.ts and appear in a separate expandable section below Core Values. VESSEL_TRADING from company.ts appears on Maritime Trading.
 
 ## Change the tagline or logo
 
-The current homepage headline is written in HomePage.tsx. The footer reads BRAND_INFO.tagline from content/site-info.ts. The HTML title and social preview text are separately defined in root index.html and are not automatically synchronized with either. Edit all relevant locations when changing branding; they intentionally retain the wording from the existing site.
+The current homepage headline is written in home/HeroSection.tsx. The footer reads BRAND_INFO.tagline from content/brand.ts. The HTML title and social preview text are separately defined in root index.html and are not automatically synchronized with either. Edit all relevant locations when changing branding; they intentionally retain the wording from the existing site.
 
 The header logo markup is in components/layout/Header.tsx. The favicon is linked in index.html. Logo assets live in public/img/. Prefer that single directory; the duplicate root img/ copy was removed because it was byte-identical and was not the Vite public asset source.
 
@@ -61,7 +72,7 @@ Remote image URLs can remain in the content map. Verify what the actual image de
 
 ## Change contact details
 
-CONTACT_INFO_PLACEHOLDERS in content/site-info.ts is shared by the footer and contact page. Replace values with verified details and update visible placeholder labels in the page where applicable. Preserve each field name unless updating its consumers too. Displayed phone/email text does not automatically become a tel:/mailto: link; update the relevant JSX if you want clickable contact details.
+CONTACT_INFO_PLACEHOLDERS in content/contact.ts is shared by the footer and contact page. Replace values with verified details and update visible placeholder labels in the page where applicable. Preserve each field name unless updating its consumers too. Displayed phone/email text does not automatically become a tel:/mailto: link; update the relevant JSX if you want clickable contact details.
 
 ## Style and animation
 
@@ -111,6 +122,6 @@ submitDemoInquiry currently accepts no form data and returns a generated referen
 
 Home has five sections: hero, unchanged introduction, concise services, Why Choose Seawise, and a closing consultation action. The footer is unchanged.
 
-Edit content/services.ts for each division's one-sentence description and three homepage capabilities. The same descriptions explain related services through components/RelatedServices.tsx. Ship Management covers ongoing vessel responsibility; Maritime Trading covers equipment supply and vessel trading; Marine Services covers standalone assignments. Keep detailed lists on their service page.
+Edit content/divisions.ts for each division's one-sentence description and three homepage capabilities. The same descriptions explain related services through components/RelatedServices.tsx. Ship Management covers ongoing vessel responsibility; Maritime Trading covers equipment supply and vessel trading; Marine Services covers standalone assignments. Keep detailed lists on their service page.
 
-About has four sections: hero/background, Our Purpose, Our Experience & Approach (including expandable additional business activities), and a closing action. The #why-seawise anchor remains valid. Avoid adding new sections that repeat the three strengths.
+About has five sections: hero/background, Our Purpose, Core Values, expandable additional business activities, and a closing action. The #why-seawise anchor points to Core Values. Keep the seven values distinct from the homepage's three company-strength summaries.

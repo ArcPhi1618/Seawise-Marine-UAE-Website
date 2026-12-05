@@ -5,32 +5,49 @@ export const SERVICE_DIVISIONS = [
   {
     id: 'ship-management',
     title: 'Ship Management',
-    description: 'Ongoing management of vessel operations, maintenance, and compliance.',
+    description: 'Professional management solutions designed to maintain vessel safety, reliability, compliance, and operational efficiency.',
     capabilities: [
-      'Technical and machinery oversight',
-      'Safety, compliance, and crew readiness',
-      'Maintenance budgets and operational coordination',
+      'Technical Ship Management',
+      'Marine & Safety Management',
+      'Crew Management & Support',
+      'Planned Maintenance Management',
+      'Procurement & Spares',
+      'Dry-Docking & Repair Coordination',
+      'Vessel Inspections',
+      'Port & Operational Support',
+      'Documentation & Compliance',
+      'Emergency & Technical Support'
     ],
   },
   {
     id: 'maritime-trading',
     title: 'Maritime Trading',
-    description: 'Sourcing and supplying marine equipment, spare parts, and vessel stores.',
+    description: 'Reliable sourcing and supply solutions for the marine industry.',
     capabilities: [
-      'Marine equipment and machinery parts',
-      'Deck, safety, and technical supplies',
-      'Procurement and delivery coordination',
+      'Marine Equipment',
+      'Ship Spare Parts',
+      'Engine & Machinery Components',
+      'Deck & Safety Equipment',
+      'Marine Consumables',
+      'Technical Supplies',
+      'Ship Stores',
+      'Procurement & Supply Coordination'
     ],
   },
   {
     id: 'marine-services',
     title: 'Marine Services',
     description:
-      'Standalone inspections, consultancy, and technical support for a specific project.',
+      'Practical technical and operational support delivered by experienced maritime professionals.',
     capabilities: [
-      'Inspections and condition assessments',
-      'Technical consultancy and troubleshooting',
-      'Repair, port, and project support',
+      'Marine Consultancy',
+      'Technical Consultancy',
+      'Vessel Condition Assessment',
+      'Pre-Purchase Vessel Inspection',
+      'Repair & Maintenance Coordination',
+      'Troubleshooting & Technical Support',
+      'Port Services Coordination',
+      'Marine Project Support'
     ],
   },
 ] satisfies { id: CanonicalPageId; title: string; description: string; capabilities: string[] }[];

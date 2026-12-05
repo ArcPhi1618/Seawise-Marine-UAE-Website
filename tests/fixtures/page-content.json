@@ -3,20 +3,19 @@
     "headings": [
       "Professional &amp; Solutions-Focused Options",
       "Practical Maritime Expertise. Reliable Solutions.",
-      "Our Services",
-      "Ship Management",
-      "Maritime Trading",
-      "Marine Services",
-      "Why Choose Seawise",
+      "OUR SERVICES",
+      "SHIP MANAGEMENT",
+      "MARITIME TRADING",
+      "MARINE SERVICES",
+      "WHY CHOOSE SEAWISE MARINE",
+      "WHAT SEAWISE MARINE STANDS FOR PROFESSIONAL MARITIME EXPERTISE",
       "Safety &amp; Integrity",
       "Technical Expertise",
       "Reliable, Efficient Operations",
       "Discuss Your Maritime Requirements"
     ],
     "sections": 5,
-    "images": [
-      "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&amp;fit=crop&amp;w=2000&amp;q=85"
-    ],
+    "images": ["img/SeawiseMarine_boat%20(1).jpg", "img/SeawiseMarine_boat%20(4).jpg"],
     "buttons": [
       "Discover Seawise Marine",
       "Explore Ship Management",
@@ -30,10 +29,14 @@
     "headings": [
       "Maritime Experience. Professional Management.",
       "Our Purpose",
-      "Our Experience &amp; Approach",
-      "Safety &amp; Integrity",
-      "Technical Expertise",
-      "Reliable, Efficient Operations",
+      "OUR CORE VALUES",
+      "SAFETY",
+      "TECHNICAL EXCELLENCE",
+      "PROFESSIONALISM",
+      "INTEGRITY",
+      "RELIABILITY",
+      "EFFICIENCY",
+      "MARITIME EXPERIENCE",
       "Events Organizing &amp; Managing",
       "General Trading Import &amp; Export",
       "Other Food Service Activities",
@@ -43,11 +46,8 @@
       "Hospitality Services",
       "Speak Directly with Our Maritime Leadership"
     ],
-    "sections": 4,
-    "images": [
-      "https://images.unsplash.com/photo-1518241353330-0f7941c2d9b5?auto=format&amp;fit=crop&amp;w=1600&amp;q=80",
-      "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&amp;fit=crop&amp;w=1600&amp;q=80"
-    ],
+    "sections": 5,
+    "images": ["img/SeawiseMarine_boat%20(3).jpg", "img/SeawiseMarine_boat%20(1).jpg"],
     "buttons": ["Request a Consultation"]
   },
   "ShipManagement": {
@@ -138,7 +138,7 @@
     ],
     "sections": 4,
     "images": [
-      "https://images.unsplash.com/photo-1508873696983-2df57036476b?auto=format&amp;fit=crop&amp;w=1600&amp;q=80",
+      "img/SeawiseMarine_boat%20(3).jpg",
       "https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&amp;fit=crop&amp;w=1600&amp;q=80"
     ],
     "buttons": [

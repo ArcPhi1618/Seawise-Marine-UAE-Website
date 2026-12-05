@@ -22,7 +22,7 @@ The header keeps its desktop dropdown and mobile drawer. Its primary controls ar
 
 ## Content and search
 
-Home is five sections in pages/HomePage.tsx. About is four sections in pages/AboutPage.tsx. The homepage introduction and footer are unchanged. Three shared themes replace the repeated promise, values, strengths, and value-proposition sections. Service pages use topic-specific content lists from content/services.ts. MaritimeTradingPage filters its local catalog by title, description, and tag, ignoring case. It does not call a search API. Search state resets when the page remounts.
+Home is five sections in pages/HomePage.tsx. About is five sections in pages/AboutPage.tsx. The homepage introduction and footer are unchanged. Home uses three company-strength summaries; About presents seven core values as cards and keeps additional business activities in a separate expandable section. Service pages use topic-specific content lists from content/services.ts. MaritimeTradingPage filters its local catalog by title, description, and tag, ignoring case. It does not call a search API. Search state resets when the page remounts.
 
 The shared image map loads local photos from public/img/. Public logos are local. Google Fonts supplies the existing font families. Brand information is used by the footer, while the homepage heading and HTML metadata are separate editable text. The current headline and footer brand wording are retained.
 
