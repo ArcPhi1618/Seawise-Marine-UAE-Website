@@ -105,7 +105,7 @@ function IntroductionSection() {
         <img
           src={MARITIME_IMAGES.tankerSea}
           alt="Cargo vessel operating at sea"
-          className="w-full h-80 object-cover border-4 border-neutral-700 ml-4"
+          className="w-full h-80 object-cover border-4 border-neutral-700 ml-4 "
           loading="lazy"
         />
       </div>
